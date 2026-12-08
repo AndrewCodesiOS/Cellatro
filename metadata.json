@@ -1,0 +1,8 @@
+{
+  "name": "Cellatro",
+  "description": "A wireless sales card game. Play hands for Chips × Mult, beat boss blinds, and open $1 packs of 5 cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

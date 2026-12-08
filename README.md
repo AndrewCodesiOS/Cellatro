@@ -1,11 +1,20 @@
-<div align="center">
+# Cellatro
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A wireless sales card game built with React, TypeScript, Vite, and Tailwind CSS. Play hands for **Chips × Mult**, beat boss blinds across 8 antes, and open **$1 packs of 5 cards** to build your team.
 
-  <h1>Built with AI Studio</h2>
+## Run Locally
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+**Prerequisites:** Node.js
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Build for production:
+   ```bash
+   npm run build
+   ```
